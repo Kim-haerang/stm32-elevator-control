@@ -8,6 +8,8 @@ NUCLEO-F411RE로 구현한 3층 엘리베이터 모형입니다. 층 버튼·UAR
 
 [전체 동작](https://drive.google.com/file/d/1EE3fmTnKbiAE042-x2fC5OMQD9OuJrPx/view) · [비상 처리](https://drive.google.com/file/d/13oAqV4IlNijQL13RI33TjWsxp0VWVCnp/view) · [UART 1→3층](https://drive.google.com/file/d/1yS5ObFpkTDXuxGA_ZArS5HB3Yzja3XVP/view) · [UART 3→2층](https://drive.google.com/file/d/1XWFjfef61wtSbKiE_9OcrOv1D8Ed3XYd/view)
 
+[발표 자료(PDF)](docs/elevator_presentation.pdf)
+
 ## 담당 역할
 
 | 구분 | 담당 |
@@ -37,6 +39,6 @@ NUCLEO-F411RE로 구현한 3층 엘리베이터 모형입니다. 층 버튼·UAR
 ## 프로젝트 구성
 
 - `firmware/`: CubeIDE 프로젝트, 애플리케이션·드라이버·HAL/CMSIS
-- `docs/`: [핀맵](docs/pinmap.md), [UART 인터페이스](docs/uart.md), [제약과 개선 후보](docs/verification.md)
+- `docs/`: [발표 자료(PDF)](docs/elevator_presentation.pdf), [핀맵](docs/pinmap.md), [UART 인터페이스](docs/uart.md), [제약과 개선 후보](docs/verification.md)
 
 CubeIDE에서 `firmware/`를 기존 프로젝트로 가져옵니다. 프로젝트 이름은 `20261109_elevatorFinal`이며, 보드/MCU는 **NUCLEO-F411RE / STM32F411RE**입니다. PC GUI 소스는 포함되어 있지 않습니다.
