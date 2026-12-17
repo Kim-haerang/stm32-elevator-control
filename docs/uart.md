@@ -26,6 +26,6 @@ USART2, 115200 baud, 8 data bits, no parity, 1 stop bit를 사용합니다.
 
 예: 1층 이동 요청은 `AA 02 10 01 13`, 상태 조회 요청은 `AA 01 14 15`입니다. 이는 코드에서 계산한 프레임이며 실물 송수신 재시험은 진행 전입니다.
 
-온습도 응답은 요청 플래그를 설정한 뒤 메인 루프의 `uart_temp_task()`에서 송신합니다. 다른 일부 응답은 수신 인터럽트 콜백 안에서 블로킹 송신하므로, 모든 UART 처리가 메인 루프에서 실행된다고 설명하면 안 됩니다.
+온습도 응답은 요청 플래그를 설정한 뒤 메인 루프의 `uart_temp_task()`에서 송신합니다. 다른 일부 응답은 수신 인터럽트 콜백 안에서 블로킹 송신합니다.
 
 소스: [프레임 처리](../firmware/Core/Src/driver/uart_protocol/uart_protocol.c), [명령 처리](../firmware/Core/Src/ap/service/uart/uart.c).
